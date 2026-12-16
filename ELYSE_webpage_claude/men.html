@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Men's Collection | ELYSÉ</title>
+
+    <link rel="stylesheet" href="https://fonts.googleapis.com">
+    <link rel="stylesheet" href="https://fonts.gstatic.com" crossorigin>
+
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="header" id="header">
+
+        <nav class="navbar">
+
+            <a href="index.html" class="logo">
+                ELYSÉ<span>.</span>
+            </a>
+
+            <ul class="nav-links" id="nav-links">
+
+                <li>
+                    <a href="index.html" class="active">Home</a>
+                </li>
+
+                <li>
+                    <a href="men.html">Men</a>
+                </li>
+
+                <li>
+                    <a href="women.html">Women</a>
+                </li>
+
+                <li>
+                    <a href="about.html">About</a>
+                </li>
+            </ul>
+
+            <div class="nav-actions">
+
+                <a href="cart.html" class="cart-link">
+                    Cart <span class="cart-count">0</span>
+                </a>
+
+                <button class="menu-toggle"
+                        id="menu-toggle"
+                        aria-label="Open navigation menu"
+                        aria-expanded="false"
+                        aria-controls="nav-links">
+                        
+                        <span></span>
+                        <span></span>
+                    
+                    </button>
+            </div>
+        </nav>
+    </header>
+
+
+
+    <!-- ==========MEN HERO========== -->
+
+    <main>
+        <section class="men-hero">
+
+            <div class="men-hero-overlay"></div>
+
+            <div class="men-hero-content">
+
+                <p>ELYSÉ — MEN'S COLLECTION</p>
+
+                <h1>
+                    BUILT TO
+                    <span>STAND OUT.</span>
+                </h1>
+
+                <p class="men-hero-description">
+                    Contemporary essentials.
+                    Everyday attitude.
+                    Made for your own identity.
+                </p>
+
+                <a href="#men-products" class="men-hero-btn">
+                    EXPLORE COLLECTION
+                    <span>↗</span>
+                </a>
+            </div>
+        </section>
+
+
+
+        <!-- ==========MEN COLLECTION INTRO========== -->
+
+
+        
+        <section class="men-intro">
+
+            <div class="men-intro-content">
+
+                <p class="men-intro-label">THE ELYSÉ EDIT</p>
+
+                <h2>MEN'S COLLECTION</h2>
+
+                <p class="men-intro-description">
+                    Discover everyday essentials designed with
+                    contemporary fits, refined details and
+                    effortless streetwear style.
+                </p>
+            </div>
+
+            <div class="men-product-count">
+                <span>07</span>
+                <p>PRODUCT</p>
+
+            </div>
+
+        </section>
+
+        <!-- MEN'S PRODUCTS -->
+
+        <section class="men-products-section" id="men-products">
+
+            <div class="men-products-toolbar">
+
+                <div class="men-category-filters">
+
+                    <button class="men-filter-btn active" data-filter="all">
+                        ALL
+                    </button>
+
+                    <button class="men-filter-btn" data-filter="t-shirts">
+                        T-SHIRTS
+                    </button>
+
+                    <button class="men-filter-btn" data-filter="bottoms">
+                        BOTTOMS
+                    </button>
+
+                    <button class="men-filter-btn" data-filter="hoodies">
+                        HOODIES
+                    </button>
+
+                </div>
+
+                <div class="men-sort">
+
+                    <select id="men-sort-products">
+
+                        <option value="featured">Featured</option>
+                        <option value="low-high">Price: Low to High</option>
+                        <option value="high-low">Price: High to Low</option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+            <div class="men-product-grid">
+
+                <!-- PRODUCT 01 -->
+
+                <article class="men-product-card"
+                        data-category="t-shirts"
+                        data-price="3490">
+
+                    <a href="product.html?id=fitted-tee" class="men-product-image">
+
+                        <img src="images/products/fitted-tee.jpg"
+                            alt="Essential Fitted Tee">
+
+                    </a>
+
+                    <div class="men-product-info">
+
+                        <p class="men-product-category">MEN / T-SHIRTS</p>
+
+                        <h3>
+                            <a href="product.html?id=fitted-tee">
+                                Essential Fitted Tee
+                            </a>
+                        </h3>
+
+                        <p class="men-product-price">Rs. 3,490</p>
+
+                    </div>
+
+                </article>
+
+                <!-- PRODUCT 02 -->
+
+                <article class="men-product-card"
+                        data-category="t-shirts"
+                        data-price="3990">
+
+                    <a href="product.html?id=boxy-tee" class="men-product-image">
+
+                        <img src="images/products/boxy-tee.jpg"
+                            alt="Heavyweight Boxy Tee">
+
+                    </a>
+
+                    <div class="men-product-info">
+
+                        <p class="men-product-category">MEN / T-SHIRTS</p>
+
+                        <h3>
+                            <a href="product.html?id=boxy-tee">
+                                Heavyweight Boxy Tee
+                            </a>
+                        </h3>
+
+                        <p class="men-product-price">Rs. 3,990</p>
+
+                    </div>
+
+                </article>
+
+                <!-- PRODUCT 03 -->
+
+                <article class="men-product-card"
+                        data-category="t-shirts"
+                        data-price="4490">
+
+                    <a href="product.html?id=graphic-tee" class="men-product-image">
+
+                        <img src="images/products/graphic-tee.jpg"
+                            alt="Washed Graphic Tee">
+
+                    </a>
+
+                    <div class="men-product-info">
+
+                        <p class="men-product-category">MEN / T-SHIRTS</p>
+
+                        <h3>
+                            <a href="product.html?id=graphic-tee">
+                                Washed Graphic Tee
+                            </a>
+                        </h3>
+
+                        <p class="men-product-price">Rs. 4,490</p>
+
+                    </div>
+
+                </article>
+
+                <!-- PRODUCT 04 -->
+
+                <article class="men-product-card"
+                        data-category="bottoms"
+                        data-price="6990">
+
+                    <a href="product.html?id=cargo-pants-men" class="men-product-image">
+
+                        <img src="images/products/cargo-pants-men.jpg"
+                            alt="Relaxed Cargo Pants">
+
+                    </a>
+
+                    <div class="men-product-info">
+
+                        <p class="men-product-category">MEN / BOTTOMS</p>
+
+                        <h3>
+                            <a href="product.html?id=cargo-pants-men">
+                                Relaxed Cargo Pants
+                            </a>
+                        </h3>
+
+                        <p class="men-product-price">Rs. 6,990</p>
+
+                    </div>
+
+                </article>
+
+                <!-- PRODUCT 05 -->
+
+                <article class="men-product-card"
+                        data-category="hoodies"
+                        data-price="7990">
+
+                    <a href="product.html?id=oversized-hoodie" class="men-product-image">
+
+                        <img src="images/products/oversized-hoodie.jpg"
+                            alt="Signature Oversized Hoodie">
+
+                    </a>
+
+                    <div class="men-product-info">
+
+                        <p class="men-product-category">MEN / HOODIES</p>
+
+                        <h3>
+                            <a href="product.html?id=oversized-hoodie">
+                                Signature Oversized Hoodie
+                            </a>
+                        </h3>
+
+                        <p class="men-product-price">Rs. 7,990</p>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- MEN'S CAMPAIGN BANNER -->
+
+        <section class="men-campaign">
+
+            <div class="men-campaign-overlay"></div>
+
+            <div class="men-campaign-content">
+
+                <p>ELYSÉ — BEYOND THE ORDINARY</p>
+
+                <h2>
+                    YOUR STYLE.
+                    <span>YOUR RULES.</span>
+                </h2>
+
+                <a href="#men-products" class="men-campaign-btn">
+                    DISCOVER MORE
+                    <span>↗</span>
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+
+    <!-- =========FOOTER========== -->
+
+
+    <footer class="footer">
+
+        <div class="footer-top">
+
+            <div class="footer-brand">
+                <a href="index.html" class="logo">ELYSÉ<span>.</span></a>
+
+                <p>
+                    Everyday streetwear.
+                    A distinctive identity.
+                </p>
+            </div>
+
+            <div class="footer-column">
+
+                    <h4>EXPLORE</h4>
+
+                    <a href="#men-products">View Collection</a>
+                    <a href="men.html">Men</a>
+                    <a href="women.html">Women</a>
+            </div>
+
+            <div class="footer-column">
+
+                <h4>INFORMATION</h4>
+
+                <a href="about.html">About Us</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+
+            <p>© <span id="current-year"></span>ELYSÉ. ALL RIGHTS RESERVED.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    
+</body>
+</html>

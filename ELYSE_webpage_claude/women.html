@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Women's Collection | ELYSÉ</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- NAV BAR -->
+
+    <header class="header" id="header">
+
+        <nav class="navbar">
+
+            <a href="index.html" class="logo">
+                ELYSÉ<span>.</span>
+            </a>
+
+            <ul class="nav-links" id="nav-links">
+
+                <li>
+                    <a href="index.html" class="active">Home</a>
+                </li>
+
+                <li>
+                    <a href="men.html">Men</a>
+                </li>
+
+                <li>
+                    <a href="women.html">Women</a>
+                </li>
+
+                <li>
+                    <a href="about.html">About</a>
+                </li>
+            </ul>
+
+            <div class="nav-actions">
+
+                <a href="cart.html" class="cart-link">
+                    Cart <span class="cart-count">0</span>
+                </a>
+
+                <button class="menu-toggle"
+                        id="menu-toggle"
+                        aria-label="Open navigation menu"
+                        aria-expanded="false"
+                        aria-controls="nav-links">
+                        
+                        <span></span>
+                        <span></span>
+                    
+                    </button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="women-hero">
+
+            <div class="women-hero-overlay"></div>
+
+            <div class="women-hero-content">
+
+                <p>ELYSÉ — WOMEN'S COLLECTION</p>
+
+                <h1>
+                    OWN YOUR
+                    <span>ENERGY.</span>
+                </h1>
+
+                <p class="women-hero-description">
+                    Effortless silhouettes.
+                    Confident expression.
+                    Style without boundaries.
+                </p>
+
+                <a href="#women-products" class="women-hero-btn">
+                    EXPLORE COLLECTION
+                    <span>↗</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- WOMEN'S COLLECTION INTRO -->
+
+        <section class="women-intro">
+
+            <div class="women-intro-content">
+
+                <p class="women-intro-label">THE ELYSÉ EDIT</p>
+
+                <h2>WOMEN'S COLLECTION</h2>
+
+                <p class="women-intro-description">
+                    Explore modern streetwear designed for
+                    effortless styling, everyday comfort and
+                    a confident expression of individuality.
+                </p>
+
+            </div>
+
+            <div class="women-product-count">
+
+                <span>05</span>
+                <p>PRODUCTS</p>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- WOMEN'S PRODUCTS -->
+
+        <section class="women-products-section" id="women-products">
+
+            <div class="women-products-toolbar">
+
+                <div class="women-category-filters">
+
+                    <button class="women-filter-btn active" data-filter="all">
+                        ALL
+                    </button>
+
+                    <button class="women-filter-btn" data-filter="t-shirts">
+                        T-SHIRTS
+                    </button>
+
+                    <button class="women-filter-btn" data-filter="tops">
+                        TOPS
+                    </button>
+
+                    <button class="women-filter-btn" data-filter="bottoms">
+                        BOTTOMS
+                    </button>
+
+                </div>
+
+                <div class="women-sort">
+
+                    <select id="women-sort-products">
+
+                        <option value="featured">Featured</option>
+                        <option value="low-high">Price: Low to High</option>
+                        <option value="high-low">Price: High to Low</option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+
+            <div class="women-product-grid">
+
+
+                <!-- PRODUCT 01 -->
+
+                <article class="women-product-card"
+                        data-category="tops"
+                        data-price="2990">
+
+                    <a href="product.html?id=crop-top" class="women-product-image">
+
+                        <img src="images/products/crop-top.jpg"
+                            alt="Essential Crop Top">
+
+                    </a>
+
+                    <div class="women-product-info">
+
+                        <p class="women-product-category">WOMEN / TOPS</p>
+
+                        <h3>
+                            <a href="product.html?id=crop-top">
+                                Essential Crop Top
+                            </a>
+                        </h3>
+
+                        <p class="women-product-price">Rs. 2,990</p>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRODUCT 02 -->
+
+                <article class="women-product-card"
+                        data-category="t-shirts"
+                        data-price="3490">
+
+                    <a href="product.html?id=baby-tee" class="women-product-image">
+
+                        <img src="images/products/baby-tee.jpg"
+                            alt="Essential Baby Tee">
+
+                    </a>
+
+                    <div class="women-product-info">
+
+                        <p class="women-product-category">WOMEN / T-SHIRTS</p>
+
+                        <h3>
+                            <a href="product.html?id=baby-tee">
+                                Essential Baby Tee
+                            </a>
+                        </h3>
+
+                        <p class="women-product-price">Rs. 3,490</p>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRODUCT 03 -->
+
+                <article class="women-product-card"
+                        data-category="tops"
+                        data-price="3990">
+
+                    <a href="product.html?id=long-sleeve-crop" class="women-product-image">
+
+                        <img src="images/products/long-sleeve-crop.jpg"
+                            alt="Long Sleeve Crop Top">
+
+                    </a>
+
+                    <div class="women-product-info">
+
+                        <p class="women-product-category">WOMEN / TOPS</p>
+
+                        <h3>
+                            <a href="product.html?id=long-sleeve-crop">
+                                Long Sleeve Crop Top
+                            </a>
+                        </h3>
+
+                        <p class="women-product-price">Rs. 3,990</p>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRODUCT 04 -->
+
+                <article class="women-product-card"
+                        data-category="tops"
+                        data-price="2290">
+
+                    <a href="product.html?id=string-strap-top" class="women-product-image">
+
+                        <img src="images/products/string-strap-top2.jpg"
+                            alt="Cotton String Strap Top">
+
+                    </a>
+
+                    <div class="women-product-info">
+
+                        <p class="women-product-category">WOMEN / TOPS</p>
+
+                        <h3>
+                            <a href="product.html?id=string-strap-top">
+                                Cotton String Strap Top
+                            </a>
+                        </h3>
+
+                        <p class="women-product-price">Rs. 2,290</p>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRODUCT 05 -->
+
+                <article class="women-product-card"
+                        data-category="bottoms"
+                        data-price="5990">
+
+                    <a href="product.html?id=sweatpants" class="women-product-image">
+
+                        <img src="images/products/sweatpants-women.jpg"
+                            alt="Relaxed Sweatpants">
+
+                    </a>
+
+                    <div class="women-product-info">
+
+                        <p class="women-product-category">WOMEN / BOTTOMS</p>
+
+                        <h3>
+                            <a href="product.html?id=sweatpants">
+                                Relaxed Sweatpants
+                            </a>
+                        </h3>
+
+                        <p class="women-product-price">Rs. 5,990</p>
+
+                    </div>
+
+                </article>
+
+
+            </div>
+
+        </section>
+
+        <!-- WOMEN'S CAMPAIGN BANNER -->
+
+        <section class="women-campaign-banner">
+
+            <div class="women-campaign-overlay"></div>
+
+            <div class="women-campaign-content">
+
+                <p class="women-campaign-label">THE ELYSÉ STATEMENT</p>
+
+                <h2>MAKE YOUR<br>OWN RULES.</h2>
+
+                <p>
+                    Style isn't about fitting in.
+                    It's about defining who you are.
+                </p>
+
+                <a href="#women-products" class="women-campaign-btn">
+                    EXPLORE THE COLLECTION
+                </a>
+
+            </div>
+
+        </section>
+
+
+
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <div class="footer-top">
+
+            <div class="footer-brand">
+                <a href="index.html" class="logo">ELYSÉ<span>.</span></a>
+
+                <p>
+                    Everyday streetwear.
+                    A distinctive identity.
+                </p>
+            </div>
+
+            <div class="footer-column">
+
+                    <h4>EXPLORE</h4>
+
+                    <a href="men.html">Men</a>
+                    <a href="women.html">Women</a>
+            </div>
+
+            <div class="footer-column">
+
+                <h4>INFORMATION</h4>
+
+                <a href="about.html">About Us</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+
+            <p>© <span id="current-year"></span>ELYSÉ. ALL RIGHTS RESERVED.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    
+</body>
+</html>

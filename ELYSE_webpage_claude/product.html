@@ -1,0 +1,245 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Product Details | ELYSÉ</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+
+    <!-- NAVBAR -->
+
+    <header class="header" id="header">
+
+        <nav class="navbar">
+
+            <a href="index.html" class="logo">
+                ELYSÉ<span>.</span>
+            </a>
+
+            <ul class="nav-links" id="nav-links">
+
+                <li>
+                    <a href="index.html" class="active">Home</a>
+                </li>
+
+                <li>
+                    <a href="men.html">Men</a>
+                </li>
+
+                <li>
+                    <a href="women.html">Women</a>
+                </li>
+
+                <li>
+                    <a href="about.html">About</a>
+                </li>
+            </ul>
+
+            <div class="nav-actions">
+
+                <a href="cart.html" class="cart-link">
+                    Cart <span class="cart-count">0</span>
+                </a>
+
+                <button class="menu-toggle"
+                        id="menu-toggle"
+                        aria-label="Open navigation menu"
+                        aria-expanded="false"
+                        aria-controls="nav-links">
+                        
+                        <span></span>
+                        <span></span>
+                    
+                    </button>
+            </div>
+        </nav>
+    </header>
+
+
+    <main>
+
+        <!-- PRODUCT DETAILS -->
+        <section class="product-details-section">
+
+            <!-- BREADCRUMB -->
+            <div class="product-breadcrumb">
+                <a href="index.html">HOME</a>
+                <span>/</span>
+                <a href="index.html">HOME</a>
+                <span>/</span>
+                <span id="breadcrumb-product-name">PRODUCT</span>
+            </div>
+
+
+            <div class="product-details-container">
+
+                <!-- PRODUCT IMAGES -->
+                <div class="product-gallery">
+
+                    <div class="product-main-image">
+                        <img
+                            id="main-product-image"
+                            src=""
+                            alt="Product Image"
+                        >
+                    </div>
+
+                    <div class="product-thumbnails" id="product-thumbnails">
+                        <!-- Thumbnails will be added using JavaScript -->
+                    </div>
+
+                </div>
+
+
+                <!-- PRODUCT INFORMATION -->
+                <div class="product-information">
+
+                    <p class="product-category" id="product-category">
+                        CATEGORY
+                    </p>
+
+                    <h1 id="product-name">
+                        Product Name
+                    </h1>
+
+                    <p class="product-price" id="product-price">
+                        Rs. 0
+                    </p>
+
+                    <p class="product-description" id="product-description">
+                        Product description will appear here.
+                    </p>
+
+
+                    <!-- COLOR SELECTION -->
+                    <div class="product-option">
+
+                        <label>COLOUR</label>
+
+                        <div class="product-colors" id="product-colors">
+                            <!-- Colors will be added using JavaScript -->
+                        </div>
+
+                    </div>
+
+
+                    <!-- SIZE SELECTION -->
+                    <div class="product-option">
+
+                        <label>SIZE</label>
+
+                        <div class="product-sizes" id="product-sizes">
+                            <!-- Sizes will be added using JavaScript -->
+                        </div>
+
+                    </div>
+
+
+                    <!-- QUANTITY -->
+                    <div class="product-option">
+
+                        <label>QUANTITY</label>
+
+                        <div class="quantity-selector">
+
+                            <button type="button" id="decrease-quantity">−</button>
+
+                            <span id="product-quantity">1</span>
+
+                            <button type="button" id="increase-quantity">+</button>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- ADD TO CART -->
+                    <button type="button" class="add-to-cart-btn" id="add-to-cart-btn">
+                        ADD TO CART
+                    </button>
+
+
+                    <!-- PRODUCT DETAILS -->
+                    <div class="product-extra-information">
+
+                        <div>
+                            <h3>MATERIAL</h3>
+                            <p id="product-material">Premium quality fabric</p>
+                        </div>
+
+                        <div>
+                            <h3>FIT</h3>
+                            <p id="product-fit">Modern relaxed fit</p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+
+    <footer class="footer">
+
+        <div class="footer-top">
+
+            <div class="footer-brand">
+                <a href="index.html" class="logo">ELYSÉ<span>.</span></a>
+
+                <p>
+                    Everyday streetwear.
+                    A distinctive identity.
+                </p>
+            </div>
+
+            <div class="footer-column">
+
+                    <h4>EXPLORE</h4>
+
+                    <a href="index.html">Home</a>
+                    <a href="men.html">Men</a>
+                    <a href="women.html">Women</a>
+            </div>
+
+            <div class="footer-column">
+
+                <h4>INFORMATION</h4>
+
+                <a href="about.html">About Us</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+
+            <p>© <span id="current-year"></span>ELYSÉ. ALL RIGHTS RESERVED.</p>
+        </div>
+    </footer>
+
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>

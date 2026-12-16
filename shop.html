@@ -1,0 +1,675 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop All | ELYSÉ</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header" id="header">
+
+        <nav class="navbar">
+
+            <a href="index.html" class="logo">
+                ELYSÉ<span>.</span>
+            </a>
+
+            <ul class="nav-links" id="nav-links">
+
+                <li>
+                    <a href="index.html" class="active">Home</a>
+                </li>
+
+                <li>
+                    <a href="shop.html">Shop</a>
+                </li>
+
+                <li>
+                    <a href="men.html">Men</a>
+                </li>
+
+                <li>
+                    <a href="women.html">Women</a>
+                </li>
+
+                <li>
+                    <a href="about.html">About</a>
+                </li>
+
+                <li>
+                    <a href="contact.html">Contact</a>
+                </li>
+            </ul>
+
+            <div class="nav-actions">
+
+                <a href="cart.html" class="cart-link">
+                    Cart <span class="cart-count">0</span>
+                </a>
+
+                <button class="menu-toggle"
+                        id="menu-toggle"
+                        aria-label="Open navigation menu"
+                        aria-expanded="false"
+                        aria-controls="nav-links">
+                        
+                        <span></span>
+                        <span></span>
+                    
+                    </button>
+            </div>
+        </nav>
+    </header>
+
+    <main class="shop-page">
+
+        <section class="shop-header">
+
+            <p class="shop-label">THE ELYSÉ COLLECTION</p>
+
+            <h1>SHOP ALL</h1>
+
+            <p class="shop-description">
+                Explore eceryday essentials, designed
+                for a distinctive identity.
+            </p>
+
+        </section>
+
+        <!-- SHOP TOOLBAR -->
+        <section class="shop-toolbar">
+
+            <div class="shop-categories">
+
+                <button class="category-btn active" data-filter="all">
+                    ALL
+                </button>
+
+                <button class="category-btn" data-filter="men">
+                    MEN
+                </button>
+
+                <button class="category-btn" data-filter="women">
+                    WOMEN
+                </button>
+
+                <button class="category-btn" data-filter="unisex">
+                    UNISEX
+                </button>
+            </div> 
+
+            <div class="shop-sort">
+
+                <label for="sort-products">SORT BY</label>
+
+                <select id="sort-products">
+                    <option value="featured">Featured</option>
+                    <option value="low-high">Price: Low to High</option>
+                    <option value="low-high">Price: High to Low</option>
+                </select>
+            </div>
+        </section>
+
+        <!-- PRODUCT GRID -->
+
+        <section class="shop-product">
+
+            <div class="shop-product-grid">
+
+                <!-- =====P1===== -->
+
+                <article class="shop-product-card" data-category="men" data-price="3490">
+
+                    <div class="shop-product-image">
+
+                        <img src="images/products/fitted-tee.jpg" 
+                             alt="Essential Fitted Tee">
+
+                    </div>
+
+                    <div class="shop-product-info">
+                        
+                        <div>
+                            <h3>Essential Fitted Tee</h3>
+                            <p>Men · Navy Blue</p>
+                        </div>
+
+                        <span>RS. 3,490</span>
+                    </div>
+                </article>
+
+                <!-- =====P2===== -->
+
+                <article class="shop-product-card" data-category="men" data-price="3990">
+
+                    <div class="shop-product-image">
+
+                        <img src="images/products/oversized-tee.jpg" 
+                             alt="Classic Oversized Tee">
+
+                    </div>
+
+                    <div class="shop-product-info">
+                        
+                        <div>
+                            <h3>Classic Oversized Tee</h3>
+                            <p>Men · Cream</p>
+                        </div>
+
+                        <span>RS. 3,990</span>
+                    </div>
+                </article>
+
+                <!-- =====P3===== -->
+
+                <article class="shop-product-card" data-category="women" data-price="6990">
+
+                    <div class="shop-product-image">
+
+                        <img src="images/products/wide-denim.jpg" 
+                             alt="Relaxed Wide Denim">
+
+                    </div>
+
+                    <div class="shop-product-info">
+                        
+                        <div>
+                            <h3>Relaxed Wide Denim</h3>
+                            <p>Women · Blue</p>
+                        </div>
+
+                        <span>RS. 6,990</span>
+                    </div>
+                </article>
+
+                <!-- =====P4===== -->
+
+                <article class="shop-product-card" data-category="women" data-price="2990">
+
+                    <div class="shop-product-image">
+
+                        <img src="images/products/crop-top.jpg" 
+                             alt="Essential Crop Top">
+
+                    </div>
+
+                    <div class="shop-product-info">
+                        
+                        <div>
+                            <h3>Essential Crop Top</h3>
+                            <p>Women · Beige</p>
+                        </div>
+
+                        <span>RS. 2,990</span>
+                    </div>
+                </article>
+
+                <!-- =====P5===== -->
+
+                <article class="shop-product-card" data-category="women" data-price="3190">
+
+                    <div class="shop-product-image">
+
+                        <img src="images/products/long-sleeve-crop.jpg" 
+                             alt="Essential Long Sleeve Crop Top">
+
+                    </div>
+
+                    <div class="shop-product-info">
+                        
+                        <div>
+                            <h3>Essential Long Sleeve Crop Top</h3>
+                            <p>Women · Beige</p>
+                        </div>
+
+                        <span>RS. 3,190</span>
+                    </div>
+                </article>
+
+                <!-- =====P6===== -->
+
+                <article class="shop-product-card" data-category="women" data-price="4190">
+
+                    <div class="shop-product-image">
+
+                        <img src="images/products/lace-blouse3.jpg" 
+                             alt="Lace Blouse With Tie Ribbons Top">
+
+                    </div>
+
+                    <div class="shop-product-info">
+                        
+                        <div>
+                            <h3>Lace Blouse With Tie Ribbons Top</h3>
+                            <p>Women · Black</p>
+                        </div>
+
+                        <span>RS. 4,190</span>
+                    </div>
+                </article>
+
+                <!-- =====P7===== -->
+
+                <article class="shop-product-card" data-category="women" data-price="2290">
+
+                    <div class="shop-product-image">
+
+                        <img src="images/products/string-strap-top2.jpg" 
+                             alt="Cotton String Strap Top">
+
+                    </div>
+
+                    <div class="shop-product-info">
+                        
+                        <div>
+                            <h3>Cotton String Strap Top</h3>
+                            <p>Women · White</p>
+                        </div>
+
+                        <span>RS. 2,290</span>
+                    </div>
+                </article>
+
+                <!-- =====P8===== -->
+
+                <article class="shop-product-card" data-category="women" data-price="6290">
+
+                    <div class="shop-product-image">
+
+                        <img src="images/products/wide-tigerskin-trouser.jpg" 
+                             alt="Wide Tigerskin Trouser">
+
+                    </div>
+
+                    <div class="shop-product-info">
+                        
+                        <div>
+                            <h3>Wide Tigerskin Trouser</h3>
+                            <p>Women </p>
+                        </div>
+
+                        <span>RS. 6,290</span>
+                    </div>
+                </article>
+
+                <!-- =====P9===== -->
+
+                <article class="shop-product-card" data-category="women" data-price="3490">
+
+                    <div class="shop-product-image">
+
+                        <img src="images/products/scarf-collar-blouse2.jpg" 
+                             alt="Scarf Collar Blouse">
+
+                    </div>
+
+                    <div class="shop-product-info">
+                        
+                        <div>
+                            <h3>Scarf Collar Blouse</h3>
+                            <p>Women · Red</p>
+                        </div>
+
+                        <span>RS. 3,490</span>
+                    </div>
+                </article>
+
+                <!-- =====P10===== -->
+
+                <article class="shop-product-card" data-category="women" data-price="4290">
+
+                    <div class="shop-product-image">
+
+                        <img src="images/products/oxford-shirt.jpg" 
+                             alt="Oxford Shirt">
+
+                    </div>
+
+                    <div class="shop-product-info">
+                        
+                        <div>
+                            <h3>Oxford Shirt</h3>
+                            <p>Women · Blue</p>
+                        </div>
+
+                        <span>RS. 4,290</span>
+                    </div>
+                </article>
+
+                <!-- =====P11===== -->
+
+                <article class="shop-product-card" data-category="women" data-price="3290">
+
+                    <div class="shop-product-image">
+
+                        <img src="images/products/long-sleeve-shirt.jpg" 
+                             alt="Long Sleeve Shirt">
+
+                    </div>
+
+                    <div class="shop-product-info">
+                        
+                        <div>
+                            <h3>Long Sleeve Shirt</h3>
+                            <p>Women · Red</p>
+                        </div>
+
+                        <span>RS. 3,290</span>
+                    </div>
+                </article>
+
+                <!-- =====P12===== -->
+
+                <article class="shop-product-card" data-category="women" data-price="6490">
+
+                    <div class="shop-product-image">
+
+                        <img src="images/products/wide-tailored-trouser.jpg" 
+                             alt="Wide Leg Tailored Trouser">
+
+                    </div>
+
+                    <div class="shop-product-info">
+                        
+                        <div>
+                            <h3>Wide Leg Tailored Trouser</h3>
+                            <p>Women · Black</p>
+                        </div>
+
+                        <span>RS. 6,490</span>
+                    </div>
+                </article>
+
+                <!-- =====P13===== -->
+
+                <article class="shop-product-card" data-category="women" data-price="3490">
+
+                    <div class="shop-product-image">
+
+                        <img src="images/products/viscose-blend-top.jpg" 
+                             alt="Viscose Blend Top">
+
+                    </div>
+
+                    <div class="shop-product-info">
+                        
+                        <div>
+                            <h3>Viscose Blend Top</h3>
+                            <p>Women · Black</p>
+                        </div>
+
+                        <span>RS. 3,490</span>
+                    </div>
+                </article>
+
+                <!-- =====P14===== -->
+
+                <article class="shop-product-card" data-category="women" data-price="5490">
+
+                    <div class="shop-product-image">
+
+                        <img src="images/products/sweatpants-women.jpg" 
+                             alt="Relaxed Sweatpant">
+
+                    </div>
+
+                    <div class="shop-product-info">
+                        
+                        <div>
+                            <h3>Relaxed Sweatpant</h3>
+                            <p>Women · Grey</p>
+                        </div>
+
+                        <span>RS. 5,490</span>
+                    </div>
+                </article>
+
+                <!-- =====P14===== -->
+
+                <article class="shop-product-card" data-category="women" data-price="4490">
+
+                    <div class="shop-product-image">
+
+                        <img src="images/products/cropped-hoodie.jpg" 
+                             alt="Cropped Hoodie">
+
+                    </div>
+
+                    <div class="shop-product-info">
+                        
+                        <div>
+                            <h3>Cropped Hoodie</h3>
+                            <p>Women · Black</p>
+                        </div>
+
+                        <span>RS. 4,490</span>
+                    </div>
+                </article>
+
+                <!-- =====P15===== -->
+
+                <article class="shop-product-card" data-category="men" data-price="7490">
+
+                    <div class="shop-product-image">
+
+                        <img src="images/products/cargo-pants-men.jpg" 
+                             alt="Cargo Pants For Men">
+
+                    </div>
+
+                    <div class="shop-product-info">
+                        
+                        <div>
+                            <h3>Cargo Pants For Men</h3>
+                            <p>Men · Black</p>
+                        </div>
+
+                        <span>RS. 7,490</span>
+                    </div>
+                </article>
+
+                <!-- =====P16===== -->
+
+                <article class="shop-product-card" data-category="women" data-price="7490">
+
+                    <div class="shop-product-image">
+
+                        <img src="images/products/cargo-pants-women.jpg" 
+                             alt="Cargo Pants For Women">
+
+                    </div>
+
+                    <div class="shop-product-info">
+                        
+                        <div>
+                            <h3>Cargo Pants For Women</h3>
+                            <p>Women · Black</p>
+                        </div>
+
+                        <span>RS. 7,490</span>
+                    </div>
+                </article>
+
+                <!-- =====P17===== -->
+
+                <article class="shop-product-card" data-category="men" data-price="2490">
+
+                    <div class="shop-product-image">
+
+                        <img src="images/products/graphic-tee.jpg" 
+                             alt="Graphic Tee">
+
+                    </div>
+
+                    <div class="shop-product-info">
+                        
+                        <div>
+                            <h3>Graphic Tee</h3>
+                            <p>Men · Black</p>
+                        </div>
+
+                        <span>RS. 2,490</span>
+                    </div>
+                </article>
+
+                <!-- =====P18===== -->
+
+                <article class="shop-product-card" data-category="men" data-price="4490">
+
+                    <div class="shop-product-image">
+
+                        <img src="images/products/oversized-hoodie.jpg" 
+                             alt="Classic Oversized Hoodie">
+
+                    </div>
+
+                    <div class="shop-product-info">
+                        
+                        <div>
+                            <h3>Classic Oversized Hoodie</h3>
+                            <p>Men · Beige</p>
+                        </div>
+
+                        <span>RS. 4,490</span>
+                    </div>
+                </article>
+
+                <!-- =====P19===== -->
+
+                <article class="shop-product-card" data-category="men" data-price="5490">
+
+                    <div class="shop-product-image">
+
+                        <img src="images/products/sweatpants-men.jpg" 
+                             alt="Sweatpants For Men">
+
+                    </div>
+
+                    <div class="shop-product-info">
+                        
+                        <div>
+                            <h3>Sweatpants For Men</h3>
+                            <p>Men · Grey</p>
+                        </div>
+
+                        <span>RS. 5,490</span>
+                    </div>
+                </article>
+
+                <!-- =====P20===== -->
+
+                <article class="shop-product-card" data-category="men" data-price="7490">
+
+                    <div class="shop-product-image">
+
+                        <img src="images/products/washed-denim.jpg" 
+                             alt="Wide Leg Washed Denim">
+
+                    </div>
+
+                    <div class="shop-product-info">
+                        
+                        <div>
+                            <h3>Wide Leg Washed Denim</h3>
+                            <p>Men · Black</p>
+                        </div>
+
+                        <span>RS. 7,490</span>
+                    </div>
+                </article>
+
+                <!-- =====P20===== -->
+
+                <article class="shop-product-card" data-category="unisex" data-price="4590">
+
+                    <div class="shop-product-image">
+
+                        <img src="images/products/crew-neck-unisex.jpg" 
+                             alt="Crew Neck Unisex">
+
+                    </div>
+
+                    <div class="shop-product-info">
+                        
+                        <div>
+                            <h3>Crew Neck Unisex</h3>
+                            <p>Unisex · Beige | Black</p>
+                        </div>
+
+                        <span>RS. 4,590</span>
+                    </div>
+                </article>
+
+                <!-- =====P21===== -->
+
+                <article class="shop-product-card" data-category="unisex" data-price="4690">
+
+                    <div class="shop-product-image">
+
+                        <img src="images/products/hoodie-unisex.jpg" 
+                             alt="Hoodie Unisex">
+
+                    </div>
+
+                    <div class="shop-product-info">
+                        
+                        <div>
+                            <h3>Hoodie Unisex</h3>
+                            <p>Unisex · Beige | Black</p>
+                        </div>
+
+                        <span>RS. 4,690</span>
+                    </div>
+                </article>
+
+                
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+
+        <div class="footer-top">
+
+            <div class="footer-brand">
+                <a href="index.html" class="logo">ELYSÉ<span>.</span></a>
+
+                <p>
+                    Everyday streetwear.
+                    A distinctive identity.
+                </p>
+            </div>
+
+            <div class="footer-column">
+
+                    <h4>EXPLORE</h4>
+
+                    <a href="shop.html">Shop All</a>
+                    <a href="men.html">Men</a>
+                    <a href="women.html">Women</a>
+            </div>
+
+            <div class="footer-column">
+
+                <h4>INFORMATION</h4>
+
+                <a href="about.html">About Us</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+
+            <p>© <span id="current-year"></span>ELYSÉ. ALL RIGHTS RESERVED.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    
+</body>
+</html>
